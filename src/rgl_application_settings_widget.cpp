@@ -219,6 +219,11 @@ RApplicationSettingsWidget::RApplicationSettingsWidget(RApplicationSettings *app
     this->aiConsentClearButton->setEnabled(this->applicationSettings->hasAiDataSharingConsent());
     aiLayout->addWidget(this->aiConsentClearButton,0,Qt::AlignLeft);
 
+    // An application without AI services never asks for the permissions.
+    // The group is kept alive and merely hidden, like the update check box
+    // of a store build, so the slots connected below need no special case.
+    aiGroupBox->setVisible(this->applicationSettings->isAiSupported());
+
     privacyLayout->addStretch(10);
 
     // Paths

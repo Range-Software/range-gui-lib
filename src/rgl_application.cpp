@@ -540,9 +540,10 @@ void RApplication::onStarted()
     }
 
     // Initialize AI agent settings manager
+    // An application without AI services keeps it empty and does not touch the settings file.
     this->aiAgentSettingsManager = new RAgentSettingsManager(this);
     QString aiAgentSettingsFileName = this->applicationSettings->getAiAgentSettingsFileName();
-    if (!aiAgentSettingsFileName.isEmpty() && QFile::exists(aiAgentSettingsFileName))
+    if (this->applicationSettings->isAiSupported() && !aiAgentSettingsFileName.isEmpty() && QFile::exists(aiAgentSettingsFileName))
     {
         try
         {
@@ -687,14 +688,17 @@ void RApplication::onAboutToQuit()
     }
 
     // Store AI agent settings session
-    QString aiAgentSettingsFileName = this->applicationSettings->getAiAgentSettingsFileName();
-    try
+    if (this->applicationSettings->isAiSupported())
     {
-        this->aiAgentSettingsManager->write(aiAgentSettingsFileName);
-    }
-    catch (const RError &error)
-    {
-        RLogger::error("Failed to write the AI agent settings session file \'%s\'. ERROR: %s\n",aiAgentSettingsFileName.toUtf8().constData(),error.getMessage().toUtf8().constData());
+        QString aiAgentSettingsFileName = this->applicationSettings->getAiAgentSettingsFileName();
+        try
+        {
+            this->aiAgentSettingsManager->write(aiAgentSettingsFileName);
+        }
+        catch (const RError &error)
+        {
+            RLogger::error("Failed to write the AI agent settings session file \'%s\'. ERROR: %s\n",aiAgentSettingsFileName.toUtf8().constData(),error.getMessage().toUtf8().constData());
+        }
     }
 
     this->finalize();

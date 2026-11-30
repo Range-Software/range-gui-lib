@@ -123,11 +123,20 @@ class RApplicationSettings : public QSettings
         QString applicationDirPath;
         //! Stored version.
         RVersion storedVersion;
+        //! Application implements AI services (not stored, declared by the application).
+        bool aiSupported;
 
     public:
 
         //! Constructor.
         explicit RApplicationSettings(QObject *parent = nullptr);
+
+        //! Return true if the application implements AI services.
+        bool isAiSupported() const;
+
+        //! Declare whether the application implements AI services.
+        //! Without it the AI settings are not shown and AI agent settings are neither read nor stored.
+        void setAiSupported(bool aiSupported);
 
         //! Set application path.
         void setDirApplicationPath(const QString &applicationDirPath);

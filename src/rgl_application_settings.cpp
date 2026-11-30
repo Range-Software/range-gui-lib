@@ -72,10 +72,21 @@ QSet<QString> RApplicationSettings::createdDirs;
 
 RApplicationSettings::RApplicationSettings(QObject *parent)
     : QSettings(parent)
+    , aiSupported(false)
 {
     this->sync();
     this->storedVersion = RVersion(this->value("version").toString());
     this->setValue("version",QVariant(RVendor::version().toString()));
+}
+
+bool RApplicationSettings::isAiSupported() const
+{
+    return this->aiSupported;
+}
+
+void RApplicationSettings::setAiSupported(bool aiSupported)
+{
+    this->aiSupported = aiSupported;
 }
 
 void RApplicationSettings::setDirApplicationPath(const QString &applicationPath)

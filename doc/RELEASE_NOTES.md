@@ -1,3 +1,23 @@
+## Version 1.4.0
+
+### Improvements
+
+- AI services are offered only by applications which implement them. An
+  application declares it with `RApplicationSettings::setAiSupported(true)`,
+  typically in its `RApplication` constructor; the default is no AI support.
+  Without it the "AI services" group of the *Privacy* page of
+  **RApplicationSettingsWidget** is hidden, and **RApplication** neither reads
+  nor stores the AI agent settings file (`aiAgentSettings.json`); the AI agent
+  settings manager stays available but empty
+
+### Upgrade notes
+
+- An application using AI services (AI chat, Cloud AI queries, AI agent
+  settings) has to call `setAiSupported(true)`, otherwise its AI agent settings
+  are no longer loaded or saved and the AI permissions cannot be withdrawn
+
+---
+
 ## Version 1.3.5
 
 ### Bug fixes
