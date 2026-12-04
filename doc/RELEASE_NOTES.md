@@ -1,3 +1,12 @@
+## Version 1.4.1
+
+### Improvements
+
+- **RApplication** uses the `RArgumentsParser::Files::Multiple` mode of
+  range-base-lib v1.3.0; command-line behaviour is unchanged
+
+---
+
 ## Version 1.4.0
 
 ### Improvements

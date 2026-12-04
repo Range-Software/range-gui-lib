@@ -401,7 +401,7 @@ void RApplication::onStarted()
         validOptions.append(RArgumentOption("reset-settings",RArgumentOption::Switch,QVariant(),"Reset all application settings to default values",RArgumentOption::Optional,false));
         validOptions.append(this->getAdditionalArgumentOptions());
 
-        RArgumentsParser argumentsParser(RApplication::arguments(),validOptions,true);
+        RArgumentsParser argumentsParser(RApplication::arguments(),validOptions,RArgumentsParser::Files::Multiple);
 
         if (argumentsParser.isSet("help"))
         {
