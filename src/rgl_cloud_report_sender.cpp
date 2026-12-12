@@ -26,7 +26,7 @@ RCloudReportSender::RCloudReportSender(const RApplicationSettings *applicationSe
 
 void RCloudReportSender::sendReport(const RReportRecord &reportRecord)
 {
-    this->cloudClient->requestSubmitReport(reportRecord);
+    this->cloudClient->requestReportSubmit(reportRecord);
 }
 
 void RCloudReportSender::sendReport(const RApplicationSettings *applicationSettings, const RReportRecord &reportRecord)

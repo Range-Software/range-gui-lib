@@ -356,6 +356,7 @@ void RApplication::sendUsageReport(const QString &logFile) const
         }
 
         RReportRecord reportRecord;
+        reportRecord.setType(RReportRecord::Usage);
         reportRecord.setReport(fileContent);
         reportRecord.setComment("Report from last run");
         RCloudReportSender::sendReport(this->applicationSettings,reportRecord);

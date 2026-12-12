@@ -18,6 +18,7 @@ RCrashReportDialog::RCrashReportDialog(RApplicationSettings *applicationSettings
                                        const QString &logFile,
                                        QWidget *parent)
     : QDialog{parent}
+    , logBrowser{nullptr}
 {
     this->reportSender = new RCloudReportSender(applicationSettings,this);
 
@@ -88,7 +89,12 @@ RCrashReportDialog::RCrashReportDialog(RApplicationSettings *applicationSettings
 void RCrashReportDialog::onReportClicked()
 {
     RReportRecord reportRecord;
-    reportRecord.setReport(this->logBrowser->toPlainText());
+    reportRecord.setType(RReportRecord::Crash);
+    // There is no log browser if the crashed instance left no log file.
+    if (this->logBrowser)
+    {
+        reportRecord.setReport(this->logBrowser->toPlainText());
+    }
     reportRecord.setComment(this->textEdit->toPlainText());
     this->reportSender->sendReport(reportRecord);
 }
