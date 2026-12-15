@@ -1,19 +1,27 @@
 ## Version 1.4.1
 
+### Compatibility
+
+- Requires range-base-lib v1.3.0 and range-cloud-lib v1.5.0
+
 ### Improvements
 
-- **RApplication** uses the `RArgumentsParser::Files::Multiple` mode of
-  range-base-lib v1.3.0; command-line behaviour is unchanged
-- Crash reports and usage reports state their type (`RReportRecord::Crash`,
-  `RReportRecord::Usage`), so that they can be told apart in the Cloud. Requires
-  range-cloud-lib v1.5.0, whose renamed `RCloudClient::requestReportSubmit()` is
-  used by **RCloudReportSender**
+#### Crash and usage reports
+
+- Reports state their type (`RReportRecord::Crash`, `RReportRecord::Usage`), so that they
+  can be told apart in the Cloud
+- **RCloudReportSender** uses the renamed `RCloudClient::requestReportSubmit()`
+
+#### Command line
+
+- **RApplication** uses the `RArgumentsParser::Files::Multiple` mode. Command-line
+  behaviour is unchanged
 
 ### Bug fixes
 
-- **RCrashReportDialog** used an uninitialised log browser when the crashed
-  instance left no log file, so sending the crash report could crash the
-  application. The report is now sent with the additional information only
+- **RCrashReportDialog** used an uninitialised log browser when the crashed instance left
+  no log file, so sending the crash report could crash the application. The report is now
+  sent with the additional information only
 
 ---
 
