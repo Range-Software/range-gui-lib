@@ -17,7 +17,7 @@ bool RAiConsent::request(QWidget *parent,
 
     const QString text = "<p>" + tr("To answer your question, the following data will be sent to <b>%1</b>:").arg(serviceName.toHtmlEscaped()) + "</p>"
                        + "<p>" + sharedData + "</p>"
-                       + "<p>" + tr("This data may include personal information about you and the people in your family tree. It is processed under the privacy policy and terms of that service.") + "</p>"
+                       + "<p>" + tr("This data may include personal information. It is processed under the privacy policy and terms of that service.") + "</p>"
                        + "<p>" + tr("Do you agree to send this data?") + "</p>";
 
     if (RMessageBox::question(parent,tr("Share data with AI service?"),text) != RMessageBox::Yes)

@@ -57,9 +57,40 @@ bool RAiChatWidget::requestDataSharingConsent()
     const QString serviceId = host.isEmpty() ? QStringLiteral("agent-type-%1").arg(static_cast<int>(agentSettings.getType())) : host;
     const QString serviceName = host.isEmpty() ? name : name + " (" + host + ")";
 
-    const QString sharedData = tr("your question and the open family tree, including names, sex, dates and places of birth and death, and relations. Pictures and notes are not sent.");
+    return RAiConsent::request(this,this->appSettings,serviceId,serviceName,this->getSharedDataDescription());
+}
 
-    return RAiConsent::request(this,this->appSettings,serviceId,serviceName,sharedData);
+QString RAiChatWidget::getSharedDataDescription() const
+{
+    return tr("your question and the data the application provides as context for it.");
+}
+
+QString RAiChatWidget::getQueryBlockedReason() const
+{
+    return QString();
+}
+
+void RAiChatWidget::updateQueryState()
+{
+    const QString blockedReason = this->getQueryBlockedReason();
+    const bool allowed = blockedReason.isEmpty();
+    this->queryEdit->setEnabled(allowed && !this->waiting);
+    this->queryEdit->setPlaceholderText(allowed ? this->queryPlaceholderText : blockedReason);
+    this->queryButton->setEnabled(allowed || this->waiting);
+}
+
+void RAiChatWidget::startNewChat()
+{
+    if (this->waiting && this->stopWaiting)
+    {
+        this->stopWaiting();
+    }
+    this->chatHistory->clear();
+    RAgent *a = this->agent;
+    QMetaObject::invokeMethod(a, [a]() {
+        a->cancelRequest();
+        a->startNewSession();
+    }, Qt::QueuedConnection);
 }
 
 void RAiChatWidget::applyCurrentAgent()
@@ -90,8 +121,9 @@ RAiChatWidget::RAiChatWidget(RAgentSettingsManager *aiAgentSettingsManager,
     QVBoxLayout *mainLayout = new QVBoxLayout;
     this->setLayout(mainLayout);
 
-    QFormLayout *formLayout = new QFormLayout;
-    mainLayout->addLayout(formLayout);
+    this->formLayout = new QFormLayout;
+    mainLayout->addLayout(this->formLayout);
+    QFormLayout *formLayout = this->formLayout;
 
     this->aiAgentCombo = new QComboBox;
     for (const QString &aiAgentName : aiAgentSettingsManager->getNames())
@@ -146,17 +178,21 @@ RAiChatWidget::RAiChatWidget(RAgentSettingsManager *aiAgentSettingsManager,
     formLayout->addRow(tr("Language"), this->languageCombo);
 
     RTextBrowser *chatHistory = new RTextBrowser(true);
+    this->chatHistory = chatHistory;
     mainLayout->addWidget(chatHistory);
 
     QHBoxLayout *queryLayout = new QHBoxLayout;
     mainLayout->addLayout(queryLayout);
 
     QLineEdit *queryEdit = new QLineEdit;
-    queryEdit->setPlaceholderText(tr("Ask your question and press Enter"));
+    this->queryEdit = queryEdit;
+    this->queryPlaceholderText = tr("Ask your question and press Enter");
+    queryEdit->setPlaceholderText(this->queryPlaceholderText);
     queryEdit->setClearButtonEnabled(true);
     queryLayout->addWidget(queryEdit);
 
     QPushButton *queryButton = new QPushButton(tr("Send"));
+    this->queryButton = queryButton;
     queryLayout->addWidget(queryButton);
 
     auto appendMarkdown = [chatHistory](const QString &markdown)
@@ -234,17 +270,25 @@ RAiChatWidget::RAiChatWidget(RAgentSettingsManager *aiAgentSettingsManager,
 
     auto isWaiting = std::make_shared<bool>(false);
 
-    auto setWaiting = [queryEdit, queryButton, isWaiting](bool waiting)
+    auto setWaiting = [this, queryButton, isWaiting](bool waiting)
     {
         *isWaiting = waiting;
+        this->waiting = waiting;
         queryButton->setText(waiting ? tr("Cancel") : tr("Send"));
-        queryEdit->setEnabled(!waiting);
+        this->updateQueryState();
+    };
+
+    this->stopWaiting = [hideWaiting, setWaiting]()
+    {
+        hideWaiting();
+        setWaiting(false);
     };
 
     auto onQuery = [this, chatHistory, queryEdit, agentPtr, appendMarkdown, showWaiting, setWaiting]()
     {
         QString text = queryEdit->text();
         if (text.isEmpty()) return;
+        if (!this->getQueryBlockedReason().isEmpty()) return;
         if (!this->requestDataSharingConsent()) return;
         appendMarkdown(QStringLiteral("---\n**") + tr("Me") + QStringLiteral(":** *") + text + QStringLiteral("*"));
         queryEdit->clear();

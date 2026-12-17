@@ -166,47 +166,62 @@
 <context>
     <name>RAiAgentSettingsWidget</name>
     <message>
-        <location filename="../src/rgl_ai_agent_settings_widget.cpp" line="23"/>
+        <location filename="../src/rgl_ai_agent_settings_widget.cpp" line="24"/>
+        <source>Fill API type, URL and model for a well known model. The API key and other values are kept.</source>
+        <translation>Remplit le type d’API, l’URL et le modèle pour un modèle connu. La clé d’API et les autres valeurs sont conservées.</translation>
+    </message>
+    <message>
+        <location filename="../src/rgl_ai_agent_settings_widget.cpp" line="25"/>
+        <source>Custom</source>
+        <translation>Personnalisé</translation>
+    </message>
+    <message>
+        <location filename="../src/rgl_ai_agent_settings_widget.cpp" line="31"/>
+        <source>Model preset</source>
+        <translation>Modèle prédéfini</translation>
+    </message>
+    <message>
+        <location filename="../src/rgl_ai_agent_settings_widget.cpp" line="34"/>
         <source>API type</source>
         <translation>Type d&apos;API</translation>
     </message>
     <message>
-        <location filename="../src/rgl_ai_agent_settings_widget.cpp" line="32"/>
+        <location filename="../src/rgl_ai_agent_settings_widget.cpp" line="43"/>
         <source>Reset</source>
         <translation>Réinitialiser</translation>
     </message>
     <message>
-        <location filename="../src/rgl_ai_agent_settings_widget.cpp" line="36"/>
+        <location filename="../src/rgl_ai_agent_settings_widget.cpp" line="47"/>
         <source>API key</source>
         <translation>Clé API</translation>
     </message>
     <message>
-        <location filename="../src/rgl_ai_agent_settings_widget.cpp" line="39"/>
+        <location filename="../src/rgl_ai_agent_settings_widget.cpp" line="50"/>
         <source>URL</source>
         <translation>URL</translation>
     </message>
     <message>
-        <location filename="../src/rgl_ai_agent_settings_widget.cpp" line="42"/>
+        <location filename="../src/rgl_ai_agent_settings_widget.cpp" line="53"/>
         <source>Model</source>
         <translation>Modèle</translation>
     </message>
     <message>
-        <location filename="../src/rgl_ai_agent_settings_widget.cpp" line="47"/>
+        <location filename="../src/rgl_ai_agent_settings_widget.cpp" line="58"/>
         <source>Temperature</source>
         <translation>Température</translation>
     </message>
     <message>
-        <location filename="../src/rgl_ai_agent_settings_widget.cpp" line="51"/>
+        <location filename="../src/rgl_ai_agent_settings_widget.cpp" line="62"/>
         <source>Max tokens</source>
         <translation>Jetons max.</translation>
     </message>
     <message>
-        <location filename="../src/rgl_ai_agent_settings_widget.cpp" line="56"/>
+        <location filename="../src/rgl_ai_agent_settings_widget.cpp" line="67"/>
         <source>Timeout</source>
         <translation>Délai d&apos;attente</translation>
     </message>
     <message>
-        <location filename="../src/rgl_ai_agent_settings_widget.cpp" line="60"/>
+        <location filename="../src/rgl_ai_agent_settings_widget.cpp" line="71"/>
         <source>Retries</source>
         <translation>Tentatives</translation>
     </message>
@@ -214,49 +229,49 @@
 <context>
     <name>RAiChatWidget</name>
     <message>
-        <location filename="../src/rgl_ai_chat_widget.cpp" line="60"/>
-        <source>your question and the open family tree, including names, sex, dates and places of birth and death, and relations. Pictures and notes are not sent.</source>
-        <translation>votre question et l&apos;arbre généalogique ouvert, y compris les noms, le sexe, les dates et lieux de naissance et de décès, ainsi que les relations. Les images et les notes ne sont pas envoyées.</translation>
+        <location filename="../src/rgl_ai_chat_widget.cpp" line="65"/>
+        <source>your question and the data the application provides as context for it.</source>
+        <translation>votre question et les données que l’application fournit comme contexte.</translation>
     </message>
     <message>
-        <location filename="../src/rgl_ai_chat_widget.cpp" line="109"/>
+        <location filename="../src/rgl_ai_chat_widget.cpp" line="141"/>
         <source>AI agent</source>
         <translation>Agent IA</translation>
     </message>
     <message>
-        <location filename="../src/rgl_ai_chat_widget.cpp" line="146"/>
+        <location filename="../src/rgl_ai_chat_widget.cpp" line="178"/>
         <source>Language</source>
         <translation>Langue</translation>
     </message>
     <message>
-        <location filename="../src/rgl_ai_chat_widget.cpp" line="155"/>
+        <location filename="../src/rgl_ai_chat_widget.cpp" line="189"/>
         <source>Ask your question and press Enter</source>
         <translation>Posez votre question et appuyez sur Entrée</translation>
     </message>
     <message>
-        <location filename="../src/rgl_ai_chat_widget.cpp" line="159"/>
-        <location filename="../src/rgl_ai_chat_widget.cpp" line="240"/>
+        <location filename="../src/rgl_ai_chat_widget.cpp" line="194"/>
+        <location filename="../src/rgl_ai_chat_widget.cpp" line="277"/>
         <source>Send</source>
         <translation>Envoyer</translation>
     </message>
     <message>
-        <location filename="../src/rgl_ai_chat_widget.cpp" line="184"/>
-        <location filename="../src/rgl_ai_chat_widget.cpp" line="216"/>
+        <location filename="../src/rgl_ai_chat_widget.cpp" line="220"/>
+        <location filename="../src/rgl_ai_chat_widget.cpp" line="252"/>
         <source>Waiting for an answer ... </source>
         <translation>En attente d&apos;une réponse ...</translation>
     </message>
     <message>
-        <location filename="../src/rgl_ai_chat_widget.cpp" line="240"/>
+        <location filename="../src/rgl_ai_chat_widget.cpp" line="277"/>
         <source>Cancel</source>
         <translation>Annuler</translation>
     </message>
     <message>
-        <location filename="../src/rgl_ai_chat_widget.cpp" line="249"/>
+        <location filename="../src/rgl_ai_chat_widget.cpp" line="293"/>
         <source>Me</source>
         <translation>Moi</translation>
     </message>
     <message>
-        <location filename="../src/rgl_ai_chat_widget.cpp" line="312"/>
+        <location filename="../src/rgl_ai_chat_widget.cpp" line="356"/>
         <source>AI</source>
         <translation>IA</translation>
     </message>
@@ -270,8 +285,8 @@
     </message>
     <message>
         <location filename="../src/rgl_ai_consent.cpp" line="20"/>
-        <source>This data may include personal information about you and the people in your family tree. It is processed under the privacy policy and terms of that service.</source>
-        <translation>Ces données peuvent contenir des informations personnelles vous concernant ainsi que les personnes de votre arbre généalogique. Elles sont traitées selon la politique de confidentialité et les conditions de ce service.</translation>
+        <source>This data may include personal information. It is processed under the privacy policy and terms of that service.</source>
+        <translation>Ces données peuvent contenir des informations personnelles. Elles sont traitées selon la politique de confidentialité et les conditions de ce service.</translation>
     </message>
     <message>
         <location filename="../src/rgl_ai_consent.cpp" line="21"/>
@@ -287,7 +302,7 @@
 <context>
     <name>RApplication</name>
     <message>
-        <location filename="../src/rgl_application.cpp" line="513"/>
+        <location filename="../src/rgl_application.cpp" line="514"/>
         <source>Application is already running</source>
         <translation>L&apos;application est déjà en cours d&apos;exécution</translation>
     </message>
@@ -330,17 +345,17 @@
         <translation>Le certificat va expirer</translation>
     </message>
     <message>
-        <location filename="../src/rgl_application.cpp" line="744"/>
+        <location filename="../src/rgl_application.cpp" line="749"/>
         <source>Following software updates are available</source>
         <translation>Les mises à jour logicielles suivantes sont disponibles</translation>
     </message>
     <message>
-        <location filename="../src/rgl_application.cpp" line="754"/>
+        <location filename="../src/rgl_application.cpp" line="759"/>
         <source>Would you like to open the software manager?</source>
         <translation>Voulez-vous ouvrir le gestionnaire de logiciels ?</translation>
     </message>
     <message>
-        <location filename="../src/rgl_application.cpp" line="756"/>
+        <location filename="../src/rgl_application.cpp" line="761"/>
         <source>Software updates available</source>
         <translation>Mises à jour logicielles disponibles</translation>
     </message>
@@ -368,17 +383,17 @@
 <context>
     <name>RApplicationSettings</name>
     <message>
-        <location filename="../src/rgl_application_settings.cpp" line="908"/>
+        <location filename="../src/rgl_application_settings.cpp" line="919"/>
         <source>Language</source>
         <translation>Langue</translation>
     </message>
     <message>
-        <location filename="../src/rgl_application_settings.cpp" line="909"/>
+        <location filename="../src/rgl_application_settings.cpp" line="920"/>
         <source>POSIX</source>
         <translation>POSIX</translation>
     </message>
     <message>
-        <location filename="../src/rgl_application_settings.cpp" line="911"/>
+        <location filename="../src/rgl_application_settings.cpp" line="922"/>
         <source>System</source>
         <translation>Système</translation>
     </message>
@@ -534,47 +549,47 @@
         <translation>Retirer les autorisations de partage de données avec l&apos;IA</translation>
     </message>
     <message>
-        <location filename="../src/rgl_application_settings_widget.cpp" line="227"/>
+        <location filename="../src/rgl_application_settings_widget.cpp" line="232"/>
         <source>Paths</source>
         <translation>Chemins</translation>
     </message>
     <message>
-        <location filename="../src/rgl_application_settings_widget.cpp" line="233"/>
+        <location filename="../src/rgl_application_settings_widget.cpp" line="238"/>
         <source>Help directory</source>
         <translation>Dossier d&apos;aide</translation>
     </message>
     <message>
-        <location filename="../src/rgl_application_settings_widget.cpp" line="238"/>
+        <location filename="../src/rgl_application_settings_widget.cpp" line="243"/>
         <source>OpenSSL tool</source>
         <translation>Outil OpenSSL</translation>
     </message>
     <message>
-        <location filename="../src/rgl_application_settings_widget.cpp" line="243"/>
+        <location filename="../src/rgl_application_settings_widget.cpp" line="248"/>
         <source>OpenSSL configuration</source>
         <translation>Configuration OpenSSL</translation>
     </message>
     <message>
-        <location filename="../src/rgl_application_settings_widget.cpp" line="257"/>
+        <location filename="../src/rgl_application_settings_widget.cpp" line="262"/>
         <source>Keyboard shortcuts</source>
         <translation>Raccourcis clavier</translation>
     </message>
     <message>
-        <location filename="../src/rgl_application_settings_widget.cpp" line="364"/>
+        <location filename="../src/rgl_application_settings_widget.cpp" line="369"/>
         <source>Language change</source>
         <translation>Changement de langue</translation>
     </message>
     <message>
-        <location filename="../src/rgl_application_settings_widget.cpp" line="364"/>
+        <location filename="../src/rgl_application_settings_widget.cpp" line="369"/>
         <source>Language change requires an application restart.</source>
         <translation>Le changement de langue nécessite un redémarrage de l&apos;application.</translation>
     </message>
     <message>
-        <location filename="../src/rgl_application_settings_widget.cpp" line="370"/>
+        <location filename="../src/rgl_application_settings_widget.cpp" line="375"/>
         <source>Format change</source>
         <translation>Changement de format</translation>
     </message>
     <message>
-        <location filename="../src/rgl_application_settings_widget.cpp" line="370"/>
+        <location filename="../src/rgl_application_settings_widget.cpp" line="375"/>
         <source>Format change requires an application restart.</source>
         <translation>Le changement de format nécessite un redémarrage de l&apos;application.</translation>
     </message>
@@ -594,12 +609,12 @@
         <translation>Barre de menus</translation>
     </message>
     <message>
-        <location filename="../src/rgl_application_settings_widget.cpp" line="376"/>
+        <location filename="../src/rgl_application_settings_widget.cpp" line="381"/>
         <source>Menubar change</source>
         <translation>Changement de barre de menus</translation>
     </message>
     <message>
-        <location filename="../src/rgl_application_settings_widget.cpp" line="376"/>
+        <location filename="../src/rgl_application_settings_widget.cpp" line="381"/>
         <source>Menubar change requires an application restart.</source>
         <translation>Le changement de barre de menus nécessite un redémarrage de l&apos;application.</translation>
     </message>
@@ -1251,47 +1266,47 @@
 <context>
     <name>RCrashReportDialog</name>
     <message>
-        <location filename="../src/rgl_crash_report_dialog.cpp" line="32"/>
+        <location filename="../src/rgl_crash_report_dialog.cpp" line="33"/>
         <source>Crash report</source>
         <translation>Rapport de plantage</translation>
     </message>
     <message>
-        <location filename="../src/rgl_crash_report_dialog.cpp" line="45"/>
+        <location filename="../src/rgl_crash_report_dialog.cpp" line="46"/>
         <source>Previous instance has terminated unexpectedly.</source>
         <translation>L&apos;instance précédente s&apos;est terminée de manière inattendue.</translation>
     </message>
     <message>
-        <location filename="../src/rgl_crash_report_dialog.cpp" line="45"/>
+        <location filename="../src/rgl_crash_report_dialog.cpp" line="46"/>
         <source>Would you like to report the crash?</source>
         <translation>Voulez-vous signaler le plantage ?</translation>
     </message>
     <message>
-        <location filename="../src/rgl_crash_report_dialog.cpp" line="51"/>
+        <location filename="../src/rgl_crash_report_dialog.cpp" line="52"/>
         <source>Log file from crashed instance</source>
         <translation>Fichier journal de l&apos;instance plantée</translation>
     </message>
     <message>
-        <location filename="../src/rgl_crash_report_dialog.cpp" line="63"/>
+        <location filename="../src/rgl_crash_report_dialog.cpp" line="64"/>
         <source>Additional information</source>
         <translation>Informations supplémentaires</translation>
     </message>
     <message>
-        <location filename="../src/rgl_crash_report_dialog.cpp" line="77"/>
+        <location filename="../src/rgl_crash_report_dialog.cpp" line="78"/>
         <source>Close</source>
         <translation>Fermer</translation>
     </message>
     <message>
-        <location filename="../src/rgl_crash_report_dialog.cpp" line="80"/>
+        <location filename="../src/rgl_crash_report_dialog.cpp" line="81"/>
         <source>Send crash report</source>
         <translation>Envoyer le rapport de plantage</translation>
     </message>
     <message>
-        <location filename="../src/rgl_crash_report_dialog.cpp" line="98"/>
+        <location filename="../src/rgl_crash_report_dialog.cpp" line="104"/>
         <source>Report sent</source>
         <translation>Rapport envoyé</translation>
     </message>
     <message>
-        <location filename="../src/rgl_crash_report_dialog.cpp" line="104"/>
+        <location filename="../src/rgl_crash_report_dialog.cpp" line="110"/>
         <source>Failed to send crash report</source>
         <translation>Échec de l&apos;envoi du rapport de plantage</translation>
     </message>

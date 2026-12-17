@@ -5,6 +5,7 @@
 #include <QHBoxLayout>
 #include <QListWidget>
 #include <QPushButton>
+#include <QSignalBlocker>
 #include "rgl_icon.h"
 
 RAiAgentSettingsListWidget::RAiAgentSettingsListWidget(RAgentSettingsManager *aiSettingsManager, QWidget *parent)
@@ -46,16 +47,20 @@ RAiAgentSettingsListWidget::RAiAgentSettingsListWidget(RAgentSettingsManager *ai
     removeButton->setDisabled(true);
     buttonsLayout->addWidget(removeButton);
 
-    QObject::connect(aiSettingsManager,&RAgentSettingsManager::settingsAdded,addItem);
+    // The settings manager outlives this widget: connections to it use the
+    // list as context so that they are dropped when the widget is destroyed.
+    QObject::connect(aiSettingsManager,&RAgentSettingsManager::settingsAdded,nameList,addItem);
 
-    QObject::connect(aiSettingsManager,&RAgentSettingsManager::settingsRemoved,[nameList](const QString &name) {
+    QObject::connect(aiSettingsManager,&RAgentSettingsManager::settingsRemoved,nameList,[nameList](const QString &name) {
         for (auto item : nameList->findItems(name,Qt::MatchExactly))
         {
             nameList->takeItem(nameList->row(item));
         }
     });
 
-    QObject::connect(aiSettingsManager,&RAgentSettingsManager::settingsRenamed,[nameList](const QString &oldName, const QString &newName) {
+    QObject::connect(aiSettingsManager,&RAgentSettingsManager::settingsRenamed,nameList,[nameList](const QString &oldName, const QString &newName) {
+        // Renamed elsewhere: update the item without treating it as a rename by the user.
+        const QSignalBlocker blocker(nameList);
         for (auto item : nameList->findItems(oldName,Qt::MatchExactly))
         {
             item->setText(newName);

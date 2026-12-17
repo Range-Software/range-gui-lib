@@ -29,6 +29,9 @@ class RAiAgentSettingsWidget : public QWidget
         void settigsChanged(const RAgentSettings &agentSettings);
         void settigsAvailable(const RAgentSettings &agentSettings);
 
+        //! A model preset was chosen by the user and applied to the settings.
+        void presetApplied(const QString &presetName);
+
 };
 
 #endif // RGL_AI_AGENT_SETTINGS_WIDGET_H

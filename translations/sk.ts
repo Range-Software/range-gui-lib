@@ -166,47 +166,62 @@
 <context>
     <name>RAiAgentSettingsWidget</name>
     <message>
-        <location filename="../src/rgl_ai_agent_settings_widget.cpp" line="23"/>
+        <location filename="../src/rgl_ai_agent_settings_widget.cpp" line="24"/>
+        <source>Fill API type, URL and model for a well known model. The API key and other values are kept.</source>
+        <translation>Vyplní typ API, URL a model pre známy model. Kľúč API a ostatné hodnoty zostanú zachované.</translation>
+    </message>
+    <message>
+        <location filename="../src/rgl_ai_agent_settings_widget.cpp" line="25"/>
+        <source>Custom</source>
+        <translation>Vlastný</translation>
+    </message>
+    <message>
+        <location filename="../src/rgl_ai_agent_settings_widget.cpp" line="31"/>
+        <source>Model preset</source>
+        <translation>Predvoľba modelu</translation>
+    </message>
+    <message>
+        <location filename="../src/rgl_ai_agent_settings_widget.cpp" line="34"/>
         <source>API type</source>
         <translation>API typ</translation>
     </message>
     <message>
-        <location filename="../src/rgl_ai_agent_settings_widget.cpp" line="32"/>
+        <location filename="../src/rgl_ai_agent_settings_widget.cpp" line="43"/>
         <source>Reset</source>
         <translation>Obnoviť</translation>
     </message>
     <message>
-        <location filename="../src/rgl_ai_agent_settings_widget.cpp" line="36"/>
+        <location filename="../src/rgl_ai_agent_settings_widget.cpp" line="47"/>
         <source>API key</source>
         <translation>API kľúč</translation>
     </message>
     <message>
-        <location filename="../src/rgl_ai_agent_settings_widget.cpp" line="39"/>
+        <location filename="../src/rgl_ai_agent_settings_widget.cpp" line="50"/>
         <source>URL</source>
         <translation>URL</translation>
     </message>
     <message>
-        <location filename="../src/rgl_ai_agent_settings_widget.cpp" line="42"/>
+        <location filename="../src/rgl_ai_agent_settings_widget.cpp" line="53"/>
         <source>Model</source>
         <translation>Model</translation>
     </message>
     <message>
-        <location filename="../src/rgl_ai_agent_settings_widget.cpp" line="47"/>
+        <location filename="../src/rgl_ai_agent_settings_widget.cpp" line="58"/>
         <source>Temperature</source>
         <translation>Teplota</translation>
     </message>
     <message>
-        <location filename="../src/rgl_ai_agent_settings_widget.cpp" line="51"/>
+        <location filename="../src/rgl_ai_agent_settings_widget.cpp" line="62"/>
         <source>Max tokens</source>
         <translation>Max. počet tokenov</translation>
     </message>
     <message>
-        <location filename="../src/rgl_ai_agent_settings_widget.cpp" line="56"/>
+        <location filename="../src/rgl_ai_agent_settings_widget.cpp" line="67"/>
         <source>Timeout</source>
         <translation>Časový limit</translation>
     </message>
     <message>
-        <location filename="../src/rgl_ai_agent_settings_widget.cpp" line="60"/>
+        <location filename="../src/rgl_ai_agent_settings_widget.cpp" line="71"/>
         <source>Retries</source>
         <translation>Pokusy</translation>
     </message>
@@ -214,49 +229,49 @@
 <context>
     <name>RAiChatWidget</name>
     <message>
-        <location filename="../src/rgl_ai_chat_widget.cpp" line="60"/>
-        <source>your question and the open family tree, including names, sex, dates and places of birth and death, and relations. Pictures and notes are not sent.</source>
-        <translation>vaša otázka a otvorený rodokmeň vrátane mien, pohlavia, dátumov a miest narodenia a úmrtia a vzťahov. Obrázky a poznámky sa neodosielajú.</translation>
+        <location filename="../src/rgl_ai_chat_widget.cpp" line="65"/>
+        <source>your question and the data the application provides as context for it.</source>
+        <translation>vaša otázka a údaje, ktoré k nej aplikácia poskytuje ako kontext.</translation>
     </message>
     <message>
-        <location filename="../src/rgl_ai_chat_widget.cpp" line="109"/>
+        <location filename="../src/rgl_ai_chat_widget.cpp" line="141"/>
         <source>AI agent</source>
         <translation>AI agent</translation>
     </message>
     <message>
-        <location filename="../src/rgl_ai_chat_widget.cpp" line="146"/>
+        <location filename="../src/rgl_ai_chat_widget.cpp" line="178"/>
         <source>Language</source>
         <translation>Jazyk</translation>
     </message>
     <message>
-        <location filename="../src/rgl_ai_chat_widget.cpp" line="155"/>
+        <location filename="../src/rgl_ai_chat_widget.cpp" line="189"/>
         <source>Ask your question and press Enter</source>
         <translation>Napíš svoju otázku a stlač Enter</translation>
     </message>
     <message>
-        <location filename="../src/rgl_ai_chat_widget.cpp" line="159"/>
-        <location filename="../src/rgl_ai_chat_widget.cpp" line="240"/>
+        <location filename="../src/rgl_ai_chat_widget.cpp" line="194"/>
+        <location filename="../src/rgl_ai_chat_widget.cpp" line="277"/>
         <source>Send</source>
         <translation>Poslať</translation>
     </message>
     <message>
-        <location filename="../src/rgl_ai_chat_widget.cpp" line="184"/>
-        <location filename="../src/rgl_ai_chat_widget.cpp" line="216"/>
+        <location filename="../src/rgl_ai_chat_widget.cpp" line="220"/>
+        <location filename="../src/rgl_ai_chat_widget.cpp" line="252"/>
         <source>Waiting for an answer ... </source>
         <translation>Čakám na odpoveď ...</translation>
     </message>
     <message>
-        <location filename="../src/rgl_ai_chat_widget.cpp" line="240"/>
+        <location filename="../src/rgl_ai_chat_widget.cpp" line="277"/>
         <source>Cancel</source>
         <translation>Zrušiť</translation>
     </message>
     <message>
-        <location filename="../src/rgl_ai_chat_widget.cpp" line="249"/>
+        <location filename="../src/rgl_ai_chat_widget.cpp" line="293"/>
         <source>Me</source>
         <translation>Ja</translation>
     </message>
     <message>
-        <location filename="../src/rgl_ai_chat_widget.cpp" line="312"/>
+        <location filename="../src/rgl_ai_chat_widget.cpp" line="356"/>
         <source>AI</source>
         <translation>AI</translation>
     </message>
@@ -270,8 +285,8 @@
     </message>
     <message>
         <location filename="../src/rgl_ai_consent.cpp" line="20"/>
-        <source>This data may include personal information about you and the people in your family tree. It is processed under the privacy policy and terms of that service.</source>
-        <translation>Tieto údaje môžu obsahovať osobné informácie o vás a o ľuďoch vo vašom rodokmeni. Spracúvajú sa podľa zásad ochrany osobných údajov a podmienok danej služby.</translation>
+        <source>This data may include personal information. It is processed under the privacy policy and terms of that service.</source>
+        <translation>Tieto údaje môžu obsahovať osobné informácie. Spracúvajú sa podľa zásad ochrany osobných údajov a podmienok danej služby.</translation>
     </message>
     <message>
         <location filename="../src/rgl_ai_consent.cpp" line="21"/>
@@ -287,7 +302,7 @@
 <context>
     <name>RApplication</name>
     <message>
-        <location filename="../src/rgl_application.cpp" line="513"/>
+        <location filename="../src/rgl_application.cpp" line="514"/>
         <source>Application is already running</source>
         <translation>Aplikácia už beží</translation>
     </message>
@@ -330,17 +345,17 @@
         <translation>Platnosť certifikátu vyprší</translation>
     </message>
     <message>
-        <location filename="../src/rgl_application.cpp" line="744"/>
+        <location filename="../src/rgl_application.cpp" line="749"/>
         <source>Following software updates are available</source>
         <translation>Sú dostupné následujúce aktualizácie softvéru</translation>
     </message>
     <message>
-        <location filename="../src/rgl_application.cpp" line="754"/>
+        <location filename="../src/rgl_application.cpp" line="759"/>
         <source>Would you like to open the software manager?</source>
         <translation>Otvoriť správcu softvéru?</translation>
     </message>
     <message>
-        <location filename="../src/rgl_application.cpp" line="756"/>
+        <location filename="../src/rgl_application.cpp" line="761"/>
         <source>Software updates available</source>
         <translation>Sú dostupné aktualizácie softvéru</translation>
     </message>
@@ -368,17 +383,17 @@
 <context>
     <name>RApplicationSettings</name>
     <message>
-        <location filename="../src/rgl_application_settings.cpp" line="908"/>
+        <location filename="../src/rgl_application_settings.cpp" line="919"/>
         <source>Language</source>
         <translation>Jazyk</translation>
     </message>
     <message>
-        <location filename="../src/rgl_application_settings.cpp" line="909"/>
+        <location filename="../src/rgl_application_settings.cpp" line="920"/>
         <source>POSIX</source>
         <translation>POSIX</translation>
     </message>
     <message>
-        <location filename="../src/rgl_application_settings.cpp" line="911"/>
+        <location filename="../src/rgl_application_settings.cpp" line="922"/>
         <source>System</source>
         <translation>Nastavenia systému</translation>
     </message>
@@ -534,47 +549,47 @@
         <translation>Odvolať súhlasy so zdieľaním údajov s AI</translation>
     </message>
     <message>
-        <location filename="../src/rgl_application_settings_widget.cpp" line="227"/>
+        <location filename="../src/rgl_application_settings_widget.cpp" line="232"/>
         <source>Paths</source>
         <translation>Cesty</translation>
     </message>
     <message>
-        <location filename="../src/rgl_application_settings_widget.cpp" line="233"/>
+        <location filename="../src/rgl_application_settings_widget.cpp" line="238"/>
         <source>Help directory</source>
         <translation>Cesta k dokumentom pomocníka</translation>
     </message>
     <message>
-        <location filename="../src/rgl_application_settings_widget.cpp" line="238"/>
+        <location filename="../src/rgl_application_settings_widget.cpp" line="243"/>
         <source>OpenSSL tool</source>
         <translation>OpenSSL nástroj</translation>
     </message>
     <message>
-        <location filename="../src/rgl_application_settings_widget.cpp" line="243"/>
+        <location filename="../src/rgl_application_settings_widget.cpp" line="248"/>
         <source>OpenSSL configuration</source>
         <translation>OpenSSL konfigurácia</translation>
     </message>
     <message>
-        <location filename="../src/rgl_application_settings_widget.cpp" line="257"/>
+        <location filename="../src/rgl_application_settings_widget.cpp" line="262"/>
         <source>Keyboard shortcuts</source>
         <translation>Klávesové skratky</translation>
     </message>
     <message>
-        <location filename="../src/rgl_application_settings_widget.cpp" line="364"/>
+        <location filename="../src/rgl_application_settings_widget.cpp" line="369"/>
         <source>Language change</source>
         <translation>Zmena jazyka</translation>
     </message>
     <message>
-        <location filename="../src/rgl_application_settings_widget.cpp" line="364"/>
+        <location filename="../src/rgl_application_settings_widget.cpp" line="369"/>
         <source>Language change requires an application restart.</source>
         <translation>Zmena jazyka vyžaduje reštart aplikácie.</translation>
     </message>
     <message>
-        <location filename="../src/rgl_application_settings_widget.cpp" line="370"/>
+        <location filename="../src/rgl_application_settings_widget.cpp" line="375"/>
         <source>Format change</source>
         <translation>Zmena formátu</translation>
     </message>
     <message>
-        <location filename="../src/rgl_application_settings_widget.cpp" line="370"/>
+        <location filename="../src/rgl_application_settings_widget.cpp" line="375"/>
         <source>Format change requires an application restart.</source>
         <translation>Zmena formátu vyžaduje reštart aplikácie.</translation>
     </message>
@@ -594,12 +609,12 @@
         <translation>Ponuka</translation>
     </message>
     <message>
-        <location filename="../src/rgl_application_settings_widget.cpp" line="376"/>
+        <location filename="../src/rgl_application_settings_widget.cpp" line="381"/>
         <source>Menubar change</source>
         <translation>Zmena ponuky</translation>
     </message>
     <message>
-        <location filename="../src/rgl_application_settings_widget.cpp" line="376"/>
+        <location filename="../src/rgl_application_settings_widget.cpp" line="381"/>
         <source>Menubar change requires an application restart.</source>
         <translation>Zmena ponuky vyžaduje reštart aplikácie.</translation>
     </message>
@@ -1251,47 +1266,47 @@
 <context>
     <name>RCrashReportDialog</name>
     <message>
-        <location filename="../src/rgl_crash_report_dialog.cpp" line="32"/>
+        <location filename="../src/rgl_crash_report_dialog.cpp" line="33"/>
         <source>Crash report</source>
         <translation>Nahlásenie havárie</translation>
     </message>
     <message>
-        <location filename="../src/rgl_crash_report_dialog.cpp" line="45"/>
+        <location filename="../src/rgl_crash_report_dialog.cpp" line="46"/>
         <source>Previous instance has terminated unexpectedly.</source>
         <translation>Predchádzajúca inštancia sa neočakávane ukončila.</translation>
     </message>
     <message>
-        <location filename="../src/rgl_crash_report_dialog.cpp" line="45"/>
+        <location filename="../src/rgl_crash_report_dialog.cpp" line="46"/>
         <source>Would you like to report the crash?</source>
         <translation>Nahlásiť haváriu?</translation>
     </message>
     <message>
-        <location filename="../src/rgl_crash_report_dialog.cpp" line="51"/>
+        <location filename="../src/rgl_crash_report_dialog.cpp" line="52"/>
         <source>Log file from crashed instance</source>
         <translation>Log súbor z havarovanej inštancie</translation>
     </message>
     <message>
-        <location filename="../src/rgl_crash_report_dialog.cpp" line="63"/>
+        <location filename="../src/rgl_crash_report_dialog.cpp" line="64"/>
         <source>Additional information</source>
         <translation>Dodatočné informácie</translation>
     </message>
     <message>
-        <location filename="../src/rgl_crash_report_dialog.cpp" line="77"/>
+        <location filename="../src/rgl_crash_report_dialog.cpp" line="78"/>
         <source>Close</source>
         <translation>Zatvoriť</translation>
     </message>
     <message>
-        <location filename="../src/rgl_crash_report_dialog.cpp" line="80"/>
+        <location filename="../src/rgl_crash_report_dialog.cpp" line="81"/>
         <source>Send crash report</source>
         <translation>Poslať hlásenie</translation>
     </message>
     <message>
-        <location filename="../src/rgl_crash_report_dialog.cpp" line="98"/>
+        <location filename="../src/rgl_crash_report_dialog.cpp" line="104"/>
         <source>Report sent</source>
         <translation>Hlásenie bolo poslané</translation>
     </message>
     <message>
-        <location filename="../src/rgl_crash_report_dialog.cpp" line="104"/>
+        <location filename="../src/rgl_crash_report_dialog.cpp" line="110"/>
         <source>Failed to send crash report</source>
         <translation>Nepodarilo sa nahlásiť haváriu</translation>
     </message>

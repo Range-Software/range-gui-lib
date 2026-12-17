@@ -30,6 +30,39 @@ RAiAgentSettingsManagerWidget::RAiAgentSettingsManagerWidget(RAgentSettingsManag
         }
     });
 
+    QObject::connect(aiAgentSettingsManager,&RAgentSettingsManager::settingsAdded,this,[this](const QString &name) {
+        this->presetNamedAgents.insert(name);
+    });
+
+    QObject::connect(aiAgentSettingsManager,&RAgentSettingsManager::settingsRenamed,this,[this](const QString &oldName, const QString &) {
+        // Renamed by the user: keep the name from now on.
+        this->presetNamedAgents.remove(oldName);
+    });
+
+    QObject::connect(aiAgentSettingsManager,&RAgentSettingsManager::settingsRemoved,this,[this](const QString &name) {
+        this->presetNamedAgents.remove(name);
+    });
+
+    QObject::connect(settingsWidget,&RAiAgentSettingsWidget::presetApplied,this,[this,aiAgentSettingsManager](const QString &presetName) {
+        if (this->selectedName.isEmpty() || !this->presetNamedAgents.contains(this->selectedName) || this->selectedName == presetName)
+        {
+            return;
+        }
+        QString newName = presetName;
+        for (uint n=2;newName != this->selectedName && aiAgentSettingsManager->containsName(newName);n++)
+        {
+            newName = QString("%1 %2").arg(presetName).arg(n);
+        }
+        if (newName == this->selectedName)
+        {
+            return;
+        }
+        QString oldName = this->selectedName;
+        this->selectedName = newName;
+        aiAgentSettingsManager->renameSettings(oldName,newName);
+        this->presetNamedAgents.insert(newName);
+    });
+
     QObject::connect(settingsWidget,&RAiAgentSettingsWidget::settigsChanged,[this,aiAgentSettingsManager,settingsWidget](const RAgentSettings &agentSettings) {
         if (!selectedName.isEmpty())
         {

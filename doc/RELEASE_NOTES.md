@@ -1,3 +1,48 @@
+## Version 1.4.2
+
+### Compatibility
+
+- Requires range-ai-lib v1.3.0
+
+### Improvements
+
+#### AI agent settings
+
+- **RAiAgentSettingsWidget** has a *Model preset* list on top. Choosing a preset fills the
+  API type, URL and model from `RAgentSettings::getPresets()` and keeps the API key and
+  the other values. Editing the type, URL or model switches the list to *Custom* unless
+  the values match another preset
+- The *Temperature* row is shown only for API types that send it
+  (`RAgentSettings::usesTemperature()`)
+- An agent added in the dialog takes the name of the model chosen from the presets
+  (e.g. *Claude Opus 5.5*), with a number from 2 appended when the name is taken. This
+  stops once the user renames the agent. New signal
+  `RAiAgentSettingsWidget::presetApplied()`
+
+### Bug fixes
+
+- **RAiAgentSettingsListWidget** crashed the application when an AI agent was added,
+  removed or renamed after the AI settings dialog had been opened and closed before.
+  Its connections to the settings manager outlived the closed dialog
+- An agent renamed outside the list (not by editing the item) was reported as an
+  invalid name and its old name stayed in the list
+
+#### AI chat
+
+- **RAiChatWidget** gives applications more control over the chat:
+  - `formLayout` is accessible, so applications can add their own rows (e.g. a topic
+    selection)
+  - `getSharedDataDescription()` describes the data shown in the permission request.
+    Its default no longer speaks of a family tree; Range Family has to override it to
+    keep its description
+  - `getQueryBlockedReason()` keeps the question field disabled and shows the reason
+    in it until `updateQueryState()` finds none
+  - `startNewChat()` clears the chat history and starts a new conversation with the
+    agent, stopping a pending question
+- **RAiConsent** no longer mentions a family tree in the permission request
+
+---
+
 ## Version 1.4.1
 
 ### Compatibility
