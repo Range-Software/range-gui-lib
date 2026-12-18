@@ -125,27 +125,27 @@
 <context>
     <name>RAiAgentSettingsListWidget</name>
     <message>
-        <location filename="../src/rgl_ai_agent_settings_list_widget.cpp" line="42"/>
+        <location filename="../src/rgl_ai_agent_settings_list_widget.cpp" line="43"/>
         <source>Add</source>
         <translation>Ajouter</translation>
     </message>
     <message>
-        <location filename="../src/rgl_ai_agent_settings_list_widget.cpp" line="45"/>
+        <location filename="../src/rgl_ai_agent_settings_list_widget.cpp" line="46"/>
         <source>Remove</source>
         <translation>Supprimer</translation>
     </message>
     <message>
-        <location filename="../src/rgl_ai_agent_settings_list_widget.cpp" line="85"/>
+        <location filename="../src/rgl_ai_agent_settings_list_widget.cpp" line="90"/>
         <source>Invalid name</source>
         <translation>Nom non valide</translation>
     </message>
     <message>
-        <location filename="../src/rgl_ai_agent_settings_list_widget.cpp" line="85"/>
+        <location filename="../src/rgl_ai_agent_settings_list_widget.cpp" line="90"/>
         <source>Suggested name already exists in the list.</source>
         <translation>Le nom suggéré existe déjà dans la liste.</translation>
     </message>
     <message>
-        <location filename="../src/rgl_ai_agent_settings_list_widget.cpp" line="96"/>
+        <location filename="../src/rgl_ai_agent_settings_list_widget.cpp" line="101"/>
         <source>New AI agent</source>
         <translation>Nouvel agent IA</translation>
     </message>
@@ -214,6 +214,11 @@
         <location filename="../src/rgl_ai_agent_settings_widget.cpp" line="62"/>
         <source>Max tokens</source>
         <translation>Jetons max.</translation>
+    </message>
+    <message>
+        <location filename="../src/rgl_ai_agent_settings_widget.cpp" line="66"/>
+        <source>seconds</source>
+        <translation>secondes</translation>
     </message>
     <message>
         <location filename="../src/rgl_ai_agent_settings_widget.cpp" line="67"/>
@@ -343,6 +348,15 @@
         <location filename="../src/rgl_application.cpp" line="322"/>
         <source>Certificate will expire</source>
         <translation>Le certificat va expirer</translation>
+    </message>
+    <message>
+        <location filename="../src/rgl_application.cpp" line="513"/>
+        <source>Failed to start.
+Application %1 @ %2 (PID = %3) seems to be already running.
+</source>
+        <translation>Échec du démarrage.
+L&apos;application %1 @ %2 (PID = %3) semble être déjà en cours d&apos;exécution.
+</translation>
     </message>
     <message>
         <location filename="../src/rgl_application.cpp" line="749"/>
@@ -1489,6 +1503,7 @@
     </message>
     <message>
         <location filename="../src/rgl_keyboard_shortcuts_editor_widget.cpp" line="32"/>
+        <location filename="../src/rgl_keyboard_shortcuts_editor_widget.cpp" line="82"/>
         <location filename="../src/rgl_keyboard_shortcuts_editor_widget.cpp" line="183"/>
         <source>Shortcut</source>
         <translation>Raccourci</translation>
@@ -1497,6 +1512,11 @@
         <location filename="../src/rgl_keyboard_shortcuts_editor_widget.cpp" line="38"/>
         <source>Target</source>
         <translation>Cible</translation>
+    </message>
+    <message>
+        <location filename="../src/rgl_keyboard_shortcuts_editor_widget.cpp" line="81"/>
+        <source>Action</source>
+        <translation>Action</translation>
     </message>
     <message>
         <location filename="../src/rgl_keyboard_shortcuts_editor_widget.cpp" line="185"/>
@@ -1520,6 +1540,11 @@
         <location filename="../src/rgl_log_browser_dialog.cpp" line="16"/>
         <source>Log file viewer</source>
         <translation>Visionneuse de fichiers journaux</translation>
+    </message>
+    <message>
+        <location filename="../src/rgl_log_browser_dialog.cpp" line="21"/>
+        <source>Log</source>
+        <translation>Journal</translation>
     </message>
     <message>
         <location filename="../src/rgl_log_browser_dialog.cpp" line="30"/>

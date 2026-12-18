@@ -18,7 +18,7 @@ RLogBrowserDialog::RLogBrowserDialog(const QString &logFileName, QWidget *parent
     QVBoxLayout *mainLayout = new QVBoxLayout;
     this->setLayout(mainLayout);
 
-    QLabel *label = new QLabel("Log: <i>" + logFileName + "</i>");
+    QLabel *label = new QLabel(tr("Log") + ": <i>" + logFileName + "</i>");
     mainLayout->addWidget(label);
 
     this->logBrowser = new RLogBrowser(logFileName,this);

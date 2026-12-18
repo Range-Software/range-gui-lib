@@ -510,7 +510,7 @@ void RApplication::onStarted()
     this->pLockFile->setStaleLockTime(0);
     if (!this->pLockFile->tryLock(0))
     {
-        QString lockMessage = "Failed to start.\nApplication " + lockAppname + " @ " + lockHostname + " (PID = " + QString::number(lockPid) + ") seems to be already running.\n";
+        QString lockMessage = tr("Failed to start.\nApplication %1 @ %2 (PID = %3) seems to be already running.\n").arg(lockAppname,lockHostname,QString::number(lockPid));
         RMessageBox::warning(nullptr,tr("Application is already running"), lockMessage);
 
         this->exit(1);

@@ -63,7 +63,7 @@ RAiAgentSettingsWidget::RAiAgentSettingsWidget(const RAgentSettings &agentSettin
 
     QSpinBox *timeoutSpin = new QSpinBox;
     timeoutSpin->setRange(1,3600);
-    timeoutSpin->setSuffix(" seconds");
+    timeoutSpin->setSuffix(" " + tr("seconds"));
     formLayout->addRow(tr("Timeout"),timeoutSpin);
 
     QSpinBox *retryCountSpin = new QSpinBox;

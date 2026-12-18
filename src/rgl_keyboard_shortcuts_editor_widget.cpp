@@ -78,8 +78,8 @@ void RKeyboardShortcutsEditorWidget::populateTree()
     this->tree->sortByColumn(0,Qt::AscendingOrder);
 
     QTreeWidgetItem* headerItem = new QTreeWidgetItem();
-    headerItem->setText(0,QString("Action"));
-    headerItem->setText(1,QString("Shortcut"));
+    headerItem->setText(0,tr("Action"));
+    headerItem->setText(1,tr("Shortcut"));
     this->tree->setHeaderItem(headerItem);
     this->tree->setRootIsDecorated(true);
 

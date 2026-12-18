@@ -125,27 +125,27 @@
 <context>
     <name>RAiAgentSettingsListWidget</name>
     <message>
-        <location filename="../src/rgl_ai_agent_settings_list_widget.cpp" line="42"/>
+        <location filename="../src/rgl_ai_agent_settings_list_widget.cpp" line="43"/>
         <source>Add</source>
-        <translation>Prodať</translation>
+        <translation>Pridať</translation>
     </message>
     <message>
-        <location filename="../src/rgl_ai_agent_settings_list_widget.cpp" line="45"/>
+        <location filename="../src/rgl_ai_agent_settings_list_widget.cpp" line="46"/>
         <source>Remove</source>
         <translation>Odstrániť</translation>
     </message>
     <message>
-        <location filename="../src/rgl_ai_agent_settings_list_widget.cpp" line="85"/>
+        <location filename="../src/rgl_ai_agent_settings_list_widget.cpp" line="90"/>
         <source>Invalid name</source>
         <translation>Neplatné meno</translation>
     </message>
     <message>
-        <location filename="../src/rgl_ai_agent_settings_list_widget.cpp" line="85"/>
+        <location filename="../src/rgl_ai_agent_settings_list_widget.cpp" line="90"/>
         <source>Suggested name already exists in the list.</source>
         <translation>Navrhnuté meno sa v zozname už vyskytuje.</translation>
     </message>
     <message>
-        <location filename="../src/rgl_ai_agent_settings_list_widget.cpp" line="96"/>
+        <location filename="../src/rgl_ai_agent_settings_list_widget.cpp" line="101"/>
         <source>New AI agent</source>
         <translation>Nový AI agent</translation>
     </message>
@@ -214,6 +214,11 @@
         <location filename="../src/rgl_ai_agent_settings_widget.cpp" line="62"/>
         <source>Max tokens</source>
         <translation>Max. počet tokenov</translation>
+    </message>
+    <message>
+        <location filename="../src/rgl_ai_agent_settings_widget.cpp" line="66"/>
+        <source>seconds</source>
+        <translation>sekúnd</translation>
     </message>
     <message>
         <location filename="../src/rgl_ai_agent_settings_widget.cpp" line="67"/>
@@ -343,6 +348,15 @@
         <location filename="../src/rgl_application.cpp" line="322"/>
         <source>Certificate will expire</source>
         <translation>Platnosť certifikátu vyprší</translation>
+    </message>
+    <message>
+        <location filename="../src/rgl_application.cpp" line="513"/>
+        <source>Failed to start.
+Application %1 @ %2 (PID = %3) seems to be already running.
+</source>
+        <translation>Spustenie zlyhalo.
+Zdá sa, že aplikácia %1 @ %2 (PID = %3) už je spustená.
+</translation>
     </message>
     <message>
         <location filename="../src/rgl_application.cpp" line="749"/>
@@ -1489,6 +1503,7 @@
     </message>
     <message>
         <location filename="../src/rgl_keyboard_shortcuts_editor_widget.cpp" line="32"/>
+        <location filename="../src/rgl_keyboard_shortcuts_editor_widget.cpp" line="82"/>
         <location filename="../src/rgl_keyboard_shortcuts_editor_widget.cpp" line="183"/>
         <source>Shortcut</source>
         <translation>Skratka</translation>
@@ -1497,6 +1512,11 @@
         <location filename="../src/rgl_keyboard_shortcuts_editor_widget.cpp" line="38"/>
         <source>Target</source>
         <translation>Cieľ</translation>
+    </message>
+    <message>
+        <location filename="../src/rgl_keyboard_shortcuts_editor_widget.cpp" line="81"/>
+        <source>Action</source>
+        <translation>Akcia</translation>
     </message>
     <message>
         <location filename="../src/rgl_keyboard_shortcuts_editor_widget.cpp" line="185"/>
@@ -1520,6 +1540,11 @@
         <location filename="../src/rgl_log_browser_dialog.cpp" line="16"/>
         <source>Log file viewer</source>
         <translation>Prehliadač log súboru</translation>
+    </message>
+    <message>
+        <location filename="../src/rgl_log_browser_dialog.cpp" line="21"/>
+        <source>Log</source>
+        <translation>Protokol</translation>
     </message>
     <message>
         <location filename="../src/rgl_log_browser_dialog.cpp" line="30"/>
