@@ -81,6 +81,8 @@ class RApplicationSettings : public QSettings
         static const QString aiAgentSettingsFileName;
         //! Log file name without path.
         static const QString logFileName;
+        //! Action history file name without path.
+        static const QString historyFileName;
         //! License file name without path.
         static const QString licenseFileName;
         //! Privacy policy file name without path.
@@ -149,6 +151,9 @@ class RApplicationSettings : public QSettings
 
         //! Return log file name.
         QString getLogFileName() const;
+
+        //! Return action history file name.
+        QString getHistoryFileName() const;
 
         //! Return document file name.
         QString findDocFileName(const QString baseName) const;

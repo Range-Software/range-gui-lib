@@ -307,50 +307,50 @@
 <context>
     <name>RApplication</name>
     <message>
-        <location filename="../src/rgl_application.cpp" line="514"/>
+        <location filename="../src/rgl_application.cpp" line="516"/>
         <source>Application is already running</source>
         <translation>Aplikacja jest już uruchomiona</translation>
     </message>
     <message>
-        <location filename="../src/rgl_application.cpp" line="288"/>
+        <location filename="../src/rgl_application.cpp" line="290"/>
         <source>Cloud client certificate has expired.</source>
         <translation>Certyfikat klienta chmury wygasł.</translation>
     </message>
     <message>
-        <location filename="../src/rgl_application.cpp" line="290"/>
-        <location filename="../src/rgl_application.cpp" line="318"/>
+        <location filename="../src/rgl_application.cpp" line="292"/>
+        <location filename="../src/rgl_application.cpp" line="320"/>
         <source>Session name</source>
         <translation>Nazwa sesji</translation>
     </message>
     <message>
-        <location filename="../src/rgl_application.cpp" line="291"/>
-        <location filename="../src/rgl_application.cpp" line="319"/>
+        <location filename="../src/rgl_application.cpp" line="293"/>
+        <location filename="../src/rgl_application.cpp" line="321"/>
         <source>Common name</source>
         <translation>Nazwa pospolita</translation>
     </message>
     <message>
-        <location filename="../src/rgl_application.cpp" line="292"/>
-        <location filename="../src/rgl_application.cpp" line="320"/>
+        <location filename="../src/rgl_application.cpp" line="294"/>
+        <location filename="../src/rgl_application.cpp" line="322"/>
         <source>Expiration date</source>
         <translation>Data wygaśnięcia</translation>
     </message>
     <message>
-        <location filename="../src/rgl_application.cpp" line="294"/>
+        <location filename="../src/rgl_application.cpp" line="296"/>
         <source>Certificate has expired</source>
         <translation>Certyfikat wygasł</translation>
     </message>
     <message>
-        <location filename="../src/rgl_application.cpp" line="316"/>
+        <location filename="../src/rgl_application.cpp" line="318"/>
         <source>Cloud client certificate will soon expire.</source>
         <translation>Certyfikat klienta chmury wkrótce wygaśnie.</translation>
     </message>
     <message>
-        <location filename="../src/rgl_application.cpp" line="322"/>
+        <location filename="../src/rgl_application.cpp" line="324"/>
         <source>Certificate will expire</source>
         <translation>Certyfikat wkrótce wygaśnie</translation>
     </message>
     <message>
-        <location filename="../src/rgl_application.cpp" line="513"/>
+        <location filename="../src/rgl_application.cpp" line="515"/>
         <source>Failed to start.
 Application %1 @ %2 (PID = %3) seems to be already running.
 </source>
@@ -359,37 +359,37 @@ Aplikacja %1 @ %2 (PID = %3) prawdopodobnie już działa.
 </translation>
     </message>
     <message>
-        <location filename="../src/rgl_application.cpp" line="749"/>
+        <location filename="../src/rgl_application.cpp" line="758"/>
         <source>Following software updates are available</source>
         <translation>Dostępne są następujące aktualizacje oprogramowania</translation>
     </message>
     <message>
-        <location filename="../src/rgl_application.cpp" line="759"/>
+        <location filename="../src/rgl_application.cpp" line="768"/>
         <source>Would you like to open the software manager?</source>
         <translation>Czy chcesz otworzyć menedżera oprogramowania?</translation>
     </message>
     <message>
-        <location filename="../src/rgl_application.cpp" line="761"/>
+        <location filename="../src/rgl_application.cpp" line="770"/>
         <source>Software updates available</source>
         <translation>Dostępne aktualizacje oprogramowania</translation>
     </message>
     <message>
-        <location filename="../src/rgl_application.cpp" line="245"/>
+        <location filename="../src/rgl_application.cpp" line="247"/>
         <source>Following directory is empty</source>
         <translation>Następujący katalog jest pusty</translation>
     </message>
     <message>
-        <location filename="../src/rgl_application.cpp" line="249"/>
+        <location filename="../src/rgl_application.cpp" line="251"/>
         <source>It can be repopulated with files which are provided with the software installation</source>
         <translation>Można go ponownie wypełnić plikami dostarczonymi wraz z instalacją oprogramowania</translation>
     </message>
     <message>
-        <location filename="../src/rgl_application.cpp" line="253"/>
+        <location filename="../src/rgl_application.cpp" line="255"/>
         <source>Would you like to repopulate it?</source>
         <translation>Czy chcesz go ponownie wypełnić?</translation>
     </message>
     <message>
-        <location filename="../src/rgl_application.cpp" line="254"/>
+        <location filename="../src/rgl_application.cpp" line="256"/>
         <source>Empty directory</source>
         <translation>Pusty katalog</translation>
     </message>
@@ -397,17 +397,17 @@ Aplikacja %1 @ %2 (PID = %3) prawdopodobnie już działa.
 <context>
     <name>RApplicationSettings</name>
     <message>
-        <location filename="../src/rgl_application_settings.cpp" line="919"/>
+        <location filename="../src/rgl_application_settings.cpp" line="925"/>
         <source>Language</source>
         <translation>Język</translation>
     </message>
     <message>
-        <location filename="../src/rgl_application_settings.cpp" line="920"/>
+        <location filename="../src/rgl_application_settings.cpp" line="926"/>
         <source>POSIX</source>
         <translation>POSIX</translation>
     </message>
     <message>
-        <location filename="../src/rgl_application_settings.cpp" line="922"/>
+        <location filename="../src/rgl_application_settings.cpp" line="928"/>
         <source>System</source>
         <translation>System</translation>
     </message>
@@ -1275,6 +1275,32 @@ Aplikacja %1 @ %2 (PID = %3) prawdopodobnie już działa.
         <location filename="../src/rgl_cloud_session_widget.cpp" line="280"/>
         <source>Private Cloud connection test</source>
         <translation>Test połączenia z chmurą prywatną</translation>
+    </message>
+</context>
+<context>
+    <name>RCommandLineWidget</name>
+    <message>
+        <location filename="../src/rgl_command_line_widget.cpp" line="25"/>
+        <source>Enter command</source>
+        <translation>Wprowadź polecenie</translation>
+    </message>
+    <message>
+        <location filename="../src/rgl_command_line_widget.cpp" line="26"/>
+        <source>Execute an action by its command, for example %1. Use up and down keys to browse previous commands.</source>
+        <translation>Wykonuje akcję za pomocą jej polecenia, na przykład %1. Klawisze w górę i w dół przeglądają poprzednie polecenia.</translation>
+    </message>
+</context>
+<context>
+    <name>RCommandProcessor</name>
+    <message>
+        <location filename="../src/rgl_command_processor.cpp" line="61"/>
+        <source>Unknown command: %1</source>
+        <translation>Nieznane polecenie: %1</translation>
+    </message>
+    <message>
+        <location filename="../src/rgl_command_processor.cpp" line="63"/>
+        <source>Command is not available now: %1</source>
+        <translation>Polecenie jest teraz niedostępne: %1</translation>
     </message>
 </context>
 <context>

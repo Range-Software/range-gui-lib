@@ -19,6 +19,19 @@
   stops once the user renames the agent. New signal
   `RAiAgentSettingsWidget::presetApplied()`
 
+#### Actions and commands
+
+- **RAction** has a *class* giving its place in the menu (e.g. `Geometry::Surface`) and a
+  *command* (e.g. `MarkSurface`), see `getClass()`, `getCommand()` and `getFullCommand()`.
+  Both are new parameters of `RAction::definition()` following the action name, so
+  applications have to provide them
+- New **RCommandProcessor** executes actions by their commands and new
+  **RCommandLineWidget** is a command line with completion and history of commands
+- New **RActionHistory** records executed actions. **RApplication** writes them to
+  `RApplicationSettings::getHistoryFileName()` (`history.log` in the log directory)
+- **RActionList** finds actions by command with `findAction()` and emits
+  `actionAboutToExecute()` before an action is executed
+
 ### Bug fixes
 
 - **RAiAgentSettingsListWidget** crashed the application when an AI agent was added,

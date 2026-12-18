@@ -10,6 +10,7 @@ qt_add_library(range-gui-lib
         src/rgl_access_mode_dialog.cpp
         src/rgl_access_owner_dialog.cpp
         src/rgl_action.cpp
+        src/rgl_action_history.cpp
         src/rgl_action_list.cpp
         src/rgl_ai_agent_settings_list_widget.cpp
         src/rgl_ai_agent_settings_manager_dialog.cpp
@@ -30,6 +31,8 @@ qt_add_library(range-gui-lib
         src/rgl_cloud_report_sender.cpp
         src/rgl_cloud_session_dialog.cpp
         src/rgl_cloud_session_widget.cpp
+        src/rgl_command_line_widget.cpp
+        src/rgl_command_processor.cpp
         src/rgl_crash_report_dialog.cpp
         src/rgl_desktop_services.cpp
         src/rgl_document_dialog.cpp
@@ -75,6 +78,7 @@ qt_add_library(range-gui-lib
         include/rgl_access_mode_dialog.h
         include/rgl_access_owner_dialog.h
         include/rgl_action.h
+        include/rgl_action_history.h
         include/rgl_action_list.h
         include/rgl_ai_agent_settings_list_widget.h
         include/rgl_ai_agent_settings_manager_dialog.h
@@ -95,6 +99,8 @@ qt_add_library(range-gui-lib
         include/rgl_cloud_report_sender.h
         include/rgl_cloud_session_dialog.h
         include/rgl_cloud_session_widget.h
+        include/rgl_command_line_widget.h
+        include/rgl_command_processor.h
         include/rgl_crash_report_dialog.h
         include/rgl_desktop_services.h
         include/rgl_document_dialog.h

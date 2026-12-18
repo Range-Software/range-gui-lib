@@ -20,6 +20,8 @@ class RAction : public QAction
             bool separator;
             QString groupName;
             QString name;
+            QString actionClass;
+            QString command;
             QString text;
             QString description;
             QString shortCut;
@@ -35,6 +37,10 @@ class RAction : public QAction
         bool separator;
         QString groupName;
         QString name;
+        //! Position in the menu in CamelCase, levels are separated by "::" (e.g. Geometry::Surface).
+        QString actionClass;
+        //! Command in CamelCase corresponding to the action text (e.g. MarkSurface).
+        QString command;
         QString defaultShortCut;
 
     public:
@@ -56,6 +62,8 @@ class RAction : public QAction
         //! Definition for trigger action.
         static Definition definition(const QString &groupName,
                                      const QString &name,
+                                     const QString &actionClass,
+                                     const QString &command,
                                      const QString &text,
                                      const QString &description,
                                      const QString &shortCut,
@@ -66,6 +74,8 @@ class RAction : public QAction
         //! Definition for toggle action.
         static Definition definition(const QString &groupName,
                                      const QString &name,
+                                     const QString &actionClass,
+                                     const QString &command,
                                      const QString &text,
                                      const QString &description,
                                      const QString &shortCut,
@@ -82,6 +92,18 @@ class RAction : public QAction
         //! Return const reference to action name.
         const QString &getName() const;
 
+        //! Separator between levels of the class and between the class and the command.
+        static const QString classSeparator;
+
+        //! Return const reference to action class.
+        const QString &getClass() const;
+
+        //! Return const reference to action command.
+        const QString &getCommand() const;
+
+        //! Return command including the class (e.g. Geometry::Surface::MarkSurface).
+        QString getFullCommand() const;
+
         //! Return const reference to default sshortcut.
         const QString &getDefaultShortcut() const;
 
@@ -89,6 +111,12 @@ class RAction : public QAction
 
         //! Execute tool action.
         void executeToolAction(const RToolInput &toolInput);
+
+    signals:
+
+        //! Action was triggered and is about to be executed.
+        //! Checkable action has already been toggled when this signal is emitted.
+        void aboutToExecute();
 
     public slots:
 

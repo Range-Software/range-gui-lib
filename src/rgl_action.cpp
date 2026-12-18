@@ -4,12 +4,16 @@
 #include "rgl_action.h"
 #include "rgl_icon.h"
 
+const QString RAction::classSeparator("::");
+
 RAction::RAction(const Definition &actionDefinition, QObject *parent)
     : QAction{parent}
 {
     this->separator = actionDefinition.separator;
     this->groupName = actionDefinition.groupName;
     this->name = actionDefinition.name;
+    this->actionClass = actionDefinition.actionClass;
+    this->command = actionDefinition.command;
     this->defaultShortCut = actionDefinition.shortCut;
 
     this->setSeparator(this->separator);
@@ -25,6 +29,9 @@ RAction::RAction(const Definition &actionDefinition, QObject *parent)
             this->setIconVisibleInMenu(true);
         }
         this->setMenuRole(actionDefinition.menuRole);
+        // Must be connected before the slot, which may not return until a dialog is closed.
+        // Checkable action is toggled also from the code, only triggered signal means it was executed.
+        QObject::connect(this, &RAction::triggered, this, &RAction::aboutToExecute);
         if (actionDefinition.checkable)
         {
             this->setCheckable(true);
@@ -52,6 +59,8 @@ RAction::Definition RAction::definition()
         QString(),
         QString(),
         QString(),
+        QString(),
+        QString(),
         false,
         nullptr,
         nullptr,
@@ -61,6 +70,8 @@ RAction::Definition RAction::definition()
 
 RAction::Definition RAction::definition(const QString &groupName,
                                         const QString &name,
+                                        const QString &actionClass,
+                                        const QString &command,
                                         const QString &text,
                                         const QString &description,
                                         const QString &shortCut,
@@ -72,6 +83,8 @@ RAction::Definition RAction::definition(const QString &groupName,
         false,
         groupName,
         name,
+        actionClass,
+        command,
         text,
         description,
         shortCut,
@@ -85,6 +98,8 @@ RAction::Definition RAction::definition(const QString &groupName,
 
 RAction::Definition RAction::definition(const QString &groupName,
                                         const QString &name,
+                                        const QString &actionClass,
+                                        const QString &command,
                                         const QString &text,
                                         const QString &description,
                                         const QString &shortCut,
@@ -96,6 +111,8 @@ RAction::Definition RAction::definition(const QString &groupName,
         false,
         groupName,
         name,
+        actionClass,
+        command,
         text,
         description,
         shortCut,
@@ -120,6 +137,21 @@ const QString &RAction::getGroupName() const
 const QString &RAction::getName() const
 {
     return this->name;
+}
+
+const QString &RAction::getClass() const
+{
+    return this->actionClass;
+}
+
+const QString &RAction::getCommand() const
+{
+    return this->command;
+}
+
+QString RAction::getFullCommand() const
+{
+    return this->actionClass.isEmpty() ? this->command : this->actionClass + RAction::classSeparator + this->command;
 }
 
 const QString &RAction::getDefaultShortcut() const

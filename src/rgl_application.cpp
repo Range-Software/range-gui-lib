@@ -15,6 +15,8 @@
 #include <rbl_logger.h>
 #include <rbl_utils.h>
 
+#include "rgl_action_history.h"
+#include "rgl_action_list.h"
 #include "rgl_application.h"
 #include "rgl_cloud_file_manager.h"
 #include "rgl_crash_report_dialog.h"
@@ -561,6 +563,13 @@ void RApplication::onStarted()
 
     // Initialize user objects
     this->initialize();
+
+    // Record executed actions
+    if (this->actionList)
+    {
+        RActionHistory *actionHistory = new RActionHistory(this->applicationSettings->getHistoryFileName(),this);
+        QObject::connect(this->actionList,&RActionList::actionAboutToExecute,actionHistory,&RActionHistory::record);
+    }
 
     // Set log file
     RLogger::getInstance().setFile(this->applicationSettings->getLogFileName());

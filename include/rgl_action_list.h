@@ -33,8 +33,20 @@ class RActionList : public QObject
         //! Return action for given action name.
         RAction *getAction(const QString &name);
 
+        //! Return action for given command including its class (case insensitive).
+        //! Return null pointer if there is no such action.
+        RAction *findAction(const QString &fullCommand) const;
+
+        //! Return sorted list of commands of all actions including their classes.
+        QStringList findFullCommands() const;
+
         //! Return list of group names.
         QStringList findGroupNames() const;
+
+    signals:
+
+        //! Action is about to be executed.
+        void actionAboutToExecute(const RAction *action);
 
     public slots:
 

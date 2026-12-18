@@ -9,7 +9,9 @@ RActionList::RActionList(const QList<RAction::Definition> &definitions, QObject 
 
     for (int i=0;i<definitions.size();i++)
     {
-        this->actions[i] = new RAction(definitions.at(i),this);
+        RAction *action = new RAction(definitions.at(i),this);
+        QObject::connect(action,&RAction::aboutToExecute,this,[this,action]() { emit this->actionAboutToExecute(action); });
+        this->actions[i] = action;
     }
 
     this->setDisabled(false);
@@ -40,6 +42,32 @@ RAction *RActionList::getAction(const QString &name)
         }
     }
     return nullptr;
+}
+
+RAction *RActionList::findAction(const QString &fullCommand) const
+{
+    for (RAction *action : this->actions)
+    {
+        if (action && !action->getCommand().isEmpty() && action->getFullCommand().compare(fullCommand,Qt::CaseInsensitive) == 0)
+        {
+            return action;
+        }
+    }
+    return nullptr;
+}
+
+QStringList RActionList::findFullCommands() const
+{
+    QStringList commands;
+    for (const RAction *action : this->actions)
+    {
+        if (action && !action->getCommand().isEmpty())
+        {
+            commands.append(action->getFullCommand());
+        }
+    }
+    commands.sort();
+    return commands;
 }
 
 QStringList RActionList::findGroupNames() const

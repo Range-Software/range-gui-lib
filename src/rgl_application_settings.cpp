@@ -37,6 +37,7 @@ const QString RApplicationSettings::Language::Pl::Name = "Polski";
 const QString RApplicationSettings::cloudSessionFileName("cloudSession.json");
 const QString RApplicationSettings::aiAgentSettingsFileName("aiAgentSettings.json");
 const QString RApplicationSettings::logFileName("application.log");
+const QString RApplicationSettings::historyFileName("history.log");
 const QString RApplicationSettings::licenseFileName("LICENSE.txt");
 const QString RApplicationSettings::privacyPolicyFileName("PRIVACY_POLICY.txt");
 const QString RApplicationSettings::releaseNotesFileName("RELEASE_NOTES.txt");
@@ -107,6 +108,11 @@ QString RApplicationSettings::getAiAgentSettingsFileName() const
 QString RApplicationSettings::getLogFileName() const
 {
     return this->getLogDir() + QDir::separator() + RApplicationSettings::logFileName;
+}
+
+QString RApplicationSettings::getHistoryFileName() const
+{
+    return this->getLogDir() + QDir::separator() + RApplicationSettings::historyFileName;
 }
 
 QString RApplicationSettings::findDocFileName(const QString baseName) const
